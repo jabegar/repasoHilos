@@ -1,0 +1,9 @@
+PROYECTO 1234 - Hilos, monitores y semaforos (PSP UD2)
+
+src/main/java
+  hilos/       h01..h09 (hilos) y p01..p05 (problemas: interbloqueo, filosofos, volatile)
+  monitores/   m01..m07
+  semaforos/   s01..s06
+
+Cada ejercicio es un paquete con sus clases y su main.
+El enunciado de cada uno esta en src/main/resources/<categoria>/<ejercicio>/ENUNCIADO.txt
